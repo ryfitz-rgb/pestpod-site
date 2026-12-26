@@ -134,3 +134,17 @@ section{padding:72px 0}
 .site-footer strong{color:#fff}
 .wrap.prose{max-width:780px}
 .bubble.in{width:fit-content;max-width:none;min-width:44px;text-align:center}
+/* real-world FAQ page */
+.faq-tagline{font-size:1.12rem;color:var(--muted);margin:6px 0 0}
+.faq-tagline strong{color:#fff}
+.faq-body{padding-top:20px}
+.faq-group{padding:0;margin:0 0 36px}
+.faq-group h2{font-size:clamp(1.3rem,2.6vw,1.65rem);padding-bottom:10px;border-bottom:2px solid var(--btn);margin-bottom:16px}
+.faq-item{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--btn);border-radius:12px;padding:18px 20px;margin:0 0 14px}
+.faq-item h3{font-size:1.08rem;line-height:1.4;margin:0 0 .5em}
+.faq-item p,.faq-item li{color:var(--text)}
+.faq-item p{margin:0}
+.faq-item ul{margin:0;padding-left:1.2em}
+.faq-item li{margin:.35em 0}
+.faq-item a{font-weight:600}
+@media (max-width:560px){.faq-item{padding:16px 16px}.faq-group{margin-bottom:28px}}
